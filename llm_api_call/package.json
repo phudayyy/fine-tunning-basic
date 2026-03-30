@@ -1,0 +1,19 @@
+{
+  "name": "fine-tune-training",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dưới đây là kế hoạch chi tiết từng bước để xây dựng một hàm bằng **Node.js**",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "dotenv": "^17.3.1",
+    "openai": "^6.33.0"
+  }
+}
