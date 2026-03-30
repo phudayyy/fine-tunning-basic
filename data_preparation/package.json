@@ -1,0 +1,17 @@
+{
+  "name": "data-preparation",
+  "version": "1.0.0",
+  "description": "Kỹ thuật Fine-tuning (cụ thể là **Supervised Fine-Tuning - SFT**) yêu cầu bộ dữ liệu tuân thủ một cấu trúc rất nghiêm ngặt. Khi được đưa đúng dạng, mô hình sẽ học được cách liên kết giữa \"Câu hỏi từ người dùng\" và \"Câu trả lời mẫu\".",
+  "main": "generateData.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "openai": "^6.33.0"
+  }
+}

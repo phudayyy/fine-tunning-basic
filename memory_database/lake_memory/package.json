@@ -1,0 +1,17 @@
+{
+  "name": "lake_memory",
+  "version": "1.0.0",
+  "description": "Nếu **Vector Database (ChromaDB)** là tệp danh mục giúp AI tìm kiếm siêu tốc, thì **Data Lake (Hồ Dữ Liệu)** là nơi  toàn bộ dữ lưu trữ tập trung liệu thô, nguyên bản (CSV, TXT, PDF, File ghi âm, v.v.).  Chúng ta lựa chọn **AWS S3 (Amazon Simple Storage Service)** vì đây là tiêu chuẩn công nghiệp (Industry Standard) cho việc xây dựng Data Lake nhờ chi phí rẻ, độ bền cao và tính bảo mật tuyệt đối.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1019.0",
+    "dotenv": "^17.3.1"
+  }
+}

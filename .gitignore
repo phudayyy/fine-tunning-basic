@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+.DS_Store
+
+# Environment variables (Sensitive)
+.env
+*.env
+
+# Build outputs
+dist/
+build/
+
+# Local database files
+storage/
+*.log
